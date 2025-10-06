@@ -114,7 +114,7 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 The application uses H2 in-memory database for simplicity. You can access the H2 console at `http://localhost:8090/h2-console` with:
 - JDBC URL: `jdbc:h2:mem:testdb`
-- Username: `sa`
+- Username: `Username`
 - Password: `password`
 
 ## Testing
